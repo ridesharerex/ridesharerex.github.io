@@ -49,3 +49,6 @@ html{scroll-padding-top:120px}.cars,.host,.step,.extra{grid-template-columns:1fr
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .brand img{flex:none}
 @media(max-width:800px){.brand{gap:8px}.brand img:first-child{width:58px}.brand img:last-child{width:136px}.btn.small{padding:7px 12px;font-size:.88rem}.hero img{object-position:22% 60%}}
+.prices{width:100%;border-collapse:collapse}.prices th,.prices td{text-align:left;vertical-align:top;padding:16px 24px 16px 0;border-top:1px solid var(--line)}
+.prices thead th{border:0;color:var(--soft);font-weight:600}.prices td{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}.prices tbody th span{display:block;font-weight:400;color:var(--soft);max-width:38em}.prices .none{font-weight:400;color:var(--soft)}
+@media(max-width:800px){.prices th,.prices td{padding-right:12px;font-size:.95rem}.prices .none{white-space:normal}}

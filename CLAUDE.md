@@ -2,7 +2,7 @@
 
 Jekyll site for ridesharerex.com, hosted on GitHub Pages. Moved from WordPress.com.
 
-This repo is public. Keep access codes, home address details, insurance or
+This repo is public. Keep access codes, insurance or
 registration images, and guest information out of it.
 
 ## Decisions
@@ -10,13 +10,23 @@ registration images, and guest information out of it.
 - No content about older cars (Lexi, Duke, Fjord, Betty) and no co-host offer.
 - Modern, simple design: black background, light text, the logo's orange as the accent.
 - Car rental information only. No blog, referrals or separate About page.
-- Guests get the Bend pickup address by Turo message, never on the site.
+- The owner wants the full pickup and drop-off details on the site, including the Bend
+  directions and map. Lockbox codes change every trip, so the video is fine to show.
 - The owner plans to upgrade to GitHub Pro after the move, to make the repo private.
 - Keep the old WordPress addresses working.
 - Nothing is pushed until the owner has approved the local preview.
 
 ## Change log
 Newest first. Add an entry for every change.
+
+### 2026-12-27, second round (local only, not pushed)
+- Rebuilt the Extras page to match the Turo listings on this date (10 for Mitsu, 8 for
+  Loretto). When extras or prices change on Turo, update `extras.html`, and the pet fee
+  in `mitsu.html` and `loretto.html`.
+- Added a Pickup and drop-off page at `/turo/turo-pu-do/` with the airport and Bend maps,
+  directions, lockbox video, key photos and drop-off steps, and linked it in the menu.
+- Moved the pickup and return details from the Guest guide to that page.
+- Owner confirmed Loretto is an XSE. Discounts and fuel stations stay as they are.
 
 ### 2026-12-27 (local only, not pushed)
 - Started a redesign from the exported WordPress content.

@@ -1,0 +1,19 @@
+title: Rideshare Rex
+tagline: Your key to Central Oregon
+description: Rent a plug-in hybrid SUV or a hybrid minivan from a local host in Bend and Redmond, Oregon. Booked through Turo.
+url: https://ridesharerex.com
+logo: /assets/img/icon.png
+lang: en_US
+turo_url: https://turo.com/us/en/drivers/12902385
+email: rex@ridesharerex.com
+
+markdown: kramdown
+plugins:
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - vendor

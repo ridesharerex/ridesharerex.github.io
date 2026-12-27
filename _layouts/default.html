@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#000000">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+  <link rel="icon" type="image/png" href="/assets/img/icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/assets/img/key.svg" alt="" width="84" height="26"><img src="/assets/img/wordmark.svg" alt="RideshareRex.com" width="176" height="19"></a>
+      <nav aria-label="Main">
+        <a href="/turo/mitsu/"{% if page.url == '/turo/mitsu/' %} aria-current="page"{% endif %}>Mitsu</a>
+        <a href="/turo/loretto/"{% if page.url == '/turo/loretto/' %} aria-current="page"{% endif %}>Loretto</a>
+        <a href="/turo/turo-extras/"{% if page.url == '/turo/turo-extras/' %} aria-current="page"{% endif %}>Extras</a>
+        <a href="/guide/"{% if page.url == '/guide/' %} aria-current="page"{% endif %}>Guest guide</a>
+      </nav>
+      <a class="btn small" href="{{ site.turo_url }}">Book on Turo</a>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Rideshare Rex</strong><br>Bend and Redmond, Oregon</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="https://www.instagram.com/ridesharerex/">Instagram</a> · <a href="https://www.tiktok.com/@ridesharerex">TikTok</a> · <a href="https://www.youtube.com/channel/UClPOg6zTpMyBb0W0Tqf4vug">YouTube</a></p>
+    </div>
+  </footer>
+</body>
+</html>

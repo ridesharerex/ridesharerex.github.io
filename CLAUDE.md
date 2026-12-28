@@ -19,13 +19,20 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, fourth round (local only, not pushed)
+- Every extra now has a photo. Added cargo box (Wikimedia Commons, CC0), Wi-Fi hotspot
+  (Unsplash) and one-way trip (Pexels).
+- Pet fee photo is now a dog in a crate in the back of a car, because the owner doesn't rent
+  a truck. Wikimedia Commons, CC BY-SA 3.0, so keep its credit line.
+- Child safety seat identified from the owner's photo as a Cosco Easy Elite 3-in-1. Size
+  limits differ between versions, so add them only from the label on the seat.
+  Made 2019/2020, no cup holder. Its photo is the owner's, cut out onto white.
+
 ### 2026-12-27, third round (local only, not pushed)
 - Ski rack is $10/day on both cars, matching Turo. Its photo is now a close-up of the
   owner's own rack, which matches the Thule #92725 product pictures.
 - One-way trips show an "Email for pricing before booking" button instead of a price.
-- Added the owner's photo of the Cosco child safety seat, cropped to that seat. Still to do:
-  its model name and size limits.
-- New pet fee photo from Unsplash: a dog in a travel crate in the back of a truck.
+- Added the owner's photo of the Cosco child safety seat, cropped to that seat.
 
 ### 2026-12-27, second round (local only, not pushed)
 - Extras page now has photos and the owner's latest Turo changes: 10 extras per car, air

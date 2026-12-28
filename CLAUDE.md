@@ -20,6 +20,8 @@ registration images, and guest information out of it.
 Newest first. Add an entry for every change.
 
 ### 2026-12-27, fourth round (local only, not pushed)
+- EV recharge photo is now the owner's photo of Mitsu charging, with the parked cars behind it
+  softened. Removed the old photo's credit line.
 - Every extra now has a photo. Added cargo box (the owner's photo of Loretto, cropped
   with a softened background), Wi-Fi hotspot (Unsplash) and one-way trip (Pexels).
 - Pet fee photo is now a dog in a crate in the back of a car, because the owner doesn't rent
@@ -40,7 +42,7 @@ Newest first. Add an entry for every change.
 - Both cars use the Thule #92725 ski rack (the owner has two). Removed the old rack and the
   old car seat.
 - Photo sources: rack is the owner's own. Refuel and distance are from Pexels. Air
-  mattress is public domain. EV charging is CC BY-SA 3.0, so keep its credit line.
+  mattress is public domain.
 - Rebuilt the Extras page to match the Turo listings on this date. When extras or prices change on Turo, update
   `extras.html`, and the pet fee in `mitsu.html` and `loretto.html`.
 - Added a Pickup and drop-off page at `/turo/turo-pu-do/` with the airport and Bend maps,

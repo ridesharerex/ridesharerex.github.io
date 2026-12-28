@@ -57,3 +57,6 @@ html{scroll-padding-top:120px}.cars,.host,.step{grid-template-columns:1fr;gap:20
 .compare{width:100%;border-collapse:collapse;table-layout:fixed}.compare th,.compare td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-top:1px solid var(--line)}
 .compare thead th,.compare thead td{border-top:0;font:600 1.2rem var(--slab)}.compare tbody th{color:var(--soft);font-weight:400}
 @media(max-width:800px){.compare th,.compare td{padding:12px 10px 12px 0;font-size:.95rem}.compare tr>:first-child{width:29%}}
+.how{padding-top:0}.how ol{list-style:none;counter-reset:h;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.how li{counter-increment:h;border-top:1px solid var(--line);padding-top:20px;margin:0}.how li::before{content:counter(h);display:block;font:600 2rem/1 var(--slab);color:var(--orange);margin-bottom:12px}.how li p{margin:0}
+@media(max-width:800px){.how ol{grid-template-columns:1fr;gap:28px}}

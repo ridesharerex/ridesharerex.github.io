@@ -19,6 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, how booking works (local only, not pushed)
+- Home page has three booking steps under the car comparison, with a note for guests new to Turo.
+  It says all payments go through Turo, because Turo bans payments outside its site.
+
 ### 2026-12-27, car comparison (published)
 - Home page has a side-by-side of Mitsu and Loretto under the cars. Seats, bags, mileage, electric
   range, all-wheel drive and snow tires come from the owner's Turo listings on this date.

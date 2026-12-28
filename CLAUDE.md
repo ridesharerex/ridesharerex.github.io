@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Pickup page by town (local only, not pushed)
+### 2026-12-27, Pickup page by town (published)
 - Redmond, Bend, Sisters and Sunriver each have their own section, with delivery fees listed the
   same way. Address delivery is $70 in every town.
 - The Bend pickup spot is called "Home Location", as on Turo (also in the Guest guide). Don't

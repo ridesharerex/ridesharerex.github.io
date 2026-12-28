@@ -19,6 +19,14 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, car comparison (local only, not pushed)
+- Home page has a side-by-side of Mitsu and Loretto under the cars. Seats, bags, mileage, electric
+  range, all-wheel drive and snow tires come from the owner's Turo listings on this date.
+
+### 2026-12-27, domain moved
+- ridesharerex.com now points to GitHub Pages, with Enforce HTTPS on. GitHub added the `CNAME`
+  file, so don't delete it. DNS stays at WordPress.com, where the domain is registered.
+
 ### 2026-12-27, pickup hours (published)
 - Pickup page has an Hours section, from the hours the owner sent: 8 AM to 11:30 PM
   and midnight to 2 AM, every day. Returns are any time. The Guest guide links to it.

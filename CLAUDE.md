@@ -19,13 +19,13 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Mitsu page review (local only, not pushed)
+### 2026-12-27, Mitsu page review (published)
 - "Book Mitsu on Turo" opens Mitsu's own listing instead of the owner's profile.
 - Replaced the 2022 reviews with four from 2026, quoted as written on the Turo listing.
 - Search description says "Central Oregon".
 - New trip-length discounts on both car pages, from the owner's Turo settings: 3+ days 3%,
-  1 week 5%, 2 weeks 10%, 3 weeks 15%, 1 month 20%. The owner pasted these for one car; guest
-  quotes for 3 weeks and a month showed the same discounts on both cars.
+  1 week 5%, 2 weeks 10%, 3 weeks 15%, 1 month 20%. The owner confirmed they apply to both
+  cars.
 - Owner confirmed the charging locations and the ChargePoint and Blink cards.
 
 ### 2026-12-27, home and pickup page review (published)

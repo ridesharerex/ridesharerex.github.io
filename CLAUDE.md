@@ -27,7 +27,12 @@ Newest first. Add an entry for every change.
 - Host section now mentions the owner's reselling business, ResellerRex, with store links
   (eBay, Poshmark, Mercari, Depop, Amazon).
 - Pickup page has a Sunriver section. Sunriver is delivery only, with no pickup spot. It
-  links to Turo for fees, because the exact fees have not been read from Turo yet.
+  links to Turo for the exact total.
+- Added approximate delivery costs to the Pickup page. Turo includes delivery in the daily rate
+  and the amount varies by trip, so these are ranges from comparing guest quotes with and
+  without delivery on this date: Redmond airport $95 to $120 (five quotes, both cars),
+  Sunriver address $55 to $66 (three quotes, both cars). Replace them if the owner gives
+  flat fees.
 
 ### 2026-12-27, published to GitHub
 - Replaced everything in the GitHub repo with this redesign and erased the old history, with

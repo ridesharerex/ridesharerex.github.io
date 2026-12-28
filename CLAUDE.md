@@ -20,8 +20,8 @@ registration images, and guest information out of it.
 Newest first. Add an entry for every change.
 
 ### 2026-12-27, fourth round (local only, not pushed)
-- Every extra now has a photo. Added cargo box (Wikimedia Commons, CC0), Wi-Fi hotspot
-  (Unsplash) and one-way trip (Pexels).
+- Every extra now has a photo. Added cargo box (the owner's photo of Loretto, cropped
+  with a softened background), Wi-Fi hotspot (Unsplash) and one-way trip (Pexels).
 - Pet fee photo is now a dog in a crate in the back of a car, because the owner doesn't rent
   a truck. Wikimedia Commons, CC BY-SA 3.0, so keep its credit line.
 - Child safety seat identified from the owner's photo as a Cosco Easy Elite 3-in-1. Size

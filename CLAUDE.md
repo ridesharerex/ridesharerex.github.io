@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, how booking works (local only, not pushed)
+### 2026-12-27, how booking works (published)
 - Home page has three booking steps under the car comparison, with a note for guests new to Turo.
   It says all payments go through Turo, because Turo bans payments outside its site.
 

@@ -29,8 +29,8 @@ Newest first. Add an entry for every change.
 - Pickup page has a Sunriver section. Sunriver is delivery only, with no pickup spot. It
   links to Turo for the exact total.
 - Guests no longer unlock or lock cars with the Turo app, because Turo ended that feature. The
-  owner unlocks Loretto remotely with the Toyota app. Drop-off steps now cover locking each
-  car; the Loretto locking step is assumed until the owner confirms it.
+  owner unlocks Loretto remotely with the Toyota app. Guests lock the car
+  themselves when they return it.
 - Added the owner's delivery fees to the Pickup page, copied from their Turo host settings
   (both cars): Redmond airport $120, Sunriver Airport $100, Bend Municipal Airport $80,
   custom delivery $70. Turo folds delivery into the daily rate, and guest quotes on this date

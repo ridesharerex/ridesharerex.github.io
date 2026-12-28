@@ -20,8 +20,12 @@ registration images, and guest information out of it.
 Newest first. Add an entry for every change.
 
 ### 2026-12-27, Loretto page review (local only, not pushed)
-- "Book Loretto on Turo" opens Loretto's own listing instead of the owner's profile.
-- Replaced the 2023 review with four from 2026, quoted as written on the Turo listing.
+- Both cars' booking buttons open the owner's Turo profile, by the owner's choice, so guests
+  pick the car there. This undoes the direct Mitsu link.
+- Seven reviews on each car page, quoted as written on Turo.
+- Replaced the features video, which was for the old Lexus, with Toyota USA's 2021 Sienna
+  overview, embedded in the page.
+- Intro says 7 seats and 36 MPG, as on the Turo listing.
 - Search description says "Central Oregon".
 
 ### 2026-12-27, Mitsu page review (published)

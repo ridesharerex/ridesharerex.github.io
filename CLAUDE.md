@@ -23,8 +23,8 @@ Newest first. Add an entry for every change.
 - Both cars' booking buttons open the owner's Turo profile, by the owner's choice, so guests
   pick the car there. This undoes the direct Mitsu link.
 - Seven reviews on each car page, quoted as written on Turo.
-- Replaced the features video, which was for the old Lexus, with Toyota USA's 2021 Sienna
-  overview, embedded in the page.
+- Replaced the features video, which was for the old Lexus, with the owner's pick, a
+  2021 Sienna XSE Hybrid tour by MikesCarInfo, embedded and starting at 41 seconds.
 - Intro says 7 seats and 36 MPG, as on the Turo listing.
 - Search description says "Central Oregon".
 

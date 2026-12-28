@@ -24,6 +24,7 @@ Newest first. Add an entry for every change.
   same way. Address delivery is $70 in every town.
 - The Bend pickup spot is called "Home Location", as on Turo (also in the Guest guide). Don't
   mention pickup spots for any other town.
+- Removed the "I deliver the car to you" lines from Sisters and Sunriver.
 
 ### 2026-12-27, Guest guide review (published)
 - Check-in: the Turo app walks guests through photo verification in the 24 hours before a trip.

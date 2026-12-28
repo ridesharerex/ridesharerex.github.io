@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Mitsu charging video (local only, not pushed)
+### 2026-12-27, Mitsu charging video (published)
 - Mitsu's page has the owner's YouTube video on charging at the Home Location, after "Where can I
   charge?".
 

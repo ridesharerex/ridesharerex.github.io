@@ -19,11 +19,11 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Extras page review (local only, not pushed)
+### 2026-12-27, Extras page review (published)
 - Ski rack photo is now the owner's wider shot, showing the whole rack on Mitsu's roof instead
   of a close-up of one end.
 - Unlimited distance lists the included miles from the owner's Turo settings: 200 a day, 1,400 a
-  week, 6,000 a month.
+  week, 6,000 a month. The owner confirmed 200 a day is standard for both cars.
 - Kayak rack says 150 pounds in total, without the confusing 75 pounds each.
 - EV recharge says it doesn't include public charging stations.
 

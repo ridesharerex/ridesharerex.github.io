@@ -19,9 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, car comparison (local only, not pushed)
+### 2026-12-27, car comparison (published)
 - Home page has a side-by-side of Mitsu and Loretto under the cars. Seats, bags, mileage, electric
   range, all-wheel drive and snow tires come from the owner's Turo listings on this date.
+- The owner confirmed both cars have snow tires on all year.
 
 ### 2026-12-27, domain moved
 - ridesharerex.com now points to GitHub Pages, with Enforce HTTPS on. GitHub added the `CNAME`

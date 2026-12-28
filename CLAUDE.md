@@ -19,6 +19,11 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, Loretto page review (local only, not pushed)
+- "Book Loretto on Turo" opens Loretto's own listing instead of the owner's profile.
+- Replaced the 2023 review with four from 2026, quoted as written on the Turo listing.
+- Search description says "Central Oregon".
+
 ### 2026-12-27, Mitsu page review (published)
 - "Book Mitsu on Turo" opens Mitsu's own listing instead of the owner's profile.
 - Replaced the 2022 reviews with four from 2026, quoted as written on the Turo listing.

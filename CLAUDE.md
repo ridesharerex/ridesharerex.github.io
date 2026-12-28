@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, home page review (local only, not pushed)
+### 2026-12-27, home and pickup page review (published)
 - Intro says "Rideshare Rex" instead of "a local host", and lists pickup and drop-off in
   Bend, Redmond, Sisters and Sunriver. Outside Bend these are deliveries.
 - Footer and home page title say "Central Oregon" instead of "Bend and Redmond, Oregon".

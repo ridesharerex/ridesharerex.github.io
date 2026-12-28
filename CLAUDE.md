@@ -25,7 +25,7 @@ Newest first. Add an entry for every change.
 - Seven reviews on each car page, quoted as written on Turo.
 - Replaced the features video, which was for the old Lexus, with the owner's pick, a
   2021 Sienna XSE Hybrid tour by MikesCarInfo, embedded and starting at 41 seconds.
-  Buttons under it jump to ten of the video's own chapters.
+  Buttons under it jump to nine of the video's own chapters.
 - Intro says 7 seats and 36 MPG, as on the Turo listing.
 - Search description says "Central Oregon".
 

@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, drop-off order (local only, not pushed)
+### 2026-12-27, drop-off order (published)
 - Drop-off steps now lock the car first, with the driver's door open, and then put the key in the
   faraday bag. Same order as the owner's scheduled Turo return message, so keep the two matching.
 

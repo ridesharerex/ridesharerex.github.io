@@ -19,19 +19,18 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Guest guide review (local only, not pushed)
+### 2026-12-27, Guest guide review (published)
 - Check-in: the Turo app walks guests through photo verification in the 24 hours before a trip.
 - Loretto guests message the owner in the Turo app to unlock the car. The faraday bag is on the
   driver's seat at pickup for both cars. Same on the Pickup page.
 - Fuel: removed the closed Exxon stations. Now lists a 76 near RDM, both Shells in Sunriver,
-  the Shell on Hwy 20 in east Bend,
-  and Chevrons near Bend airport and Reed Market Rd.
+  the Shell on Hwy 20 in east Bend, and Chevrons near Bend airport and Reed Market Rd.
 - Extras must be added before the trip starts (also on the Extras page).
 - Mentions Sunriver delivery, and has a new search description.
 - Removed the faraday bag video, photos and pocket details, because the owner has a new bag. Add
   photos of the new bag when the owner sends them.
-- Drop-off: the faraday bag and the lockbox go in the center console for both cars. The owner
-  gets back in with a spare key.
+- Drop-off: the faraday bag goes in the center console for both cars, plus the lockbox for Mitsu.
+  Loretto has no lockbox. The owner gets back in with a spare key.
 
 ### 2026-12-27, Extras page review (published)
 - Ski rack photo is now the owner's wider shot, showing the whole rack on Mitsu's roof instead

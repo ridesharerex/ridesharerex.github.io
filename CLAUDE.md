@@ -21,7 +21,8 @@ Newest first. Add an entry for every change.
 
 ### 2026-12-27, Mitsu key and driving video (local only, not pushed)
 - Mitsu's page has the owner's 2023 YouTube video on getting the key and driving basics, first in
-  the questions, with a note that the faraday bag is now on the driver's seat.
+  the questions, with a list of what it covers (from the owner) and a note that the faraday bag
+  is now on the driver's seat.
 
 ### 2026-12-27, airport pickup video (local only, not pushed)
 - Pickup page's Redmond section has the owner's 2022 YouTube video on contactless pickup and

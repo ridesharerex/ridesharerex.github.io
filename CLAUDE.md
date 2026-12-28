@@ -19,6 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, airport pickup video (local only, not pushed)
+- Pickup page's Redmond section has the owner's 2022 YouTube video on contactless pickup and
+  drop-off at RDM with Mitsu, with a note to follow the page if a step differs.
+
 ### 2026-12-27, Mitsu charging video (published)
 - Mitsu's page has the owner's YouTube video on charging at the Home Location, after "Where can I
   charge?".

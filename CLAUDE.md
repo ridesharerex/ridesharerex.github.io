@@ -19,6 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, Mitsu charging video (local only, not pushed)
+- Mitsu's page has the owner's YouTube video on charging at the Home Location, after "Where can I
+  charge?".
+
 ### 2026-12-27, drop-off order (published)
 - Drop-off steps now lock the car first, with the driver's door open, and then put the key in the
   faraday bag. Same order as the owner's scheduled Turo return message, so keep the two matching.

@@ -19,9 +19,9 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, pickup hours (local only, not pushed)
-- Pickup page has a Pickup hours section, from the hours the owner sent: 8 AM to 11:30 PM
-  and midnight to 2 AM, every day. The Guest guide links to it.
+### 2026-12-27, pickup hours (published)
+- Pickup page has an Hours section, from the hours the owner sent: 8 AM to 11:30 PM
+  and midnight to 2 AM, every day. Returns are any time. The Guest guide links to it.
 
 ### 2026-12-27, Pickup page by town (published)
 - Redmond, Bend, Sisters and Sunriver each have their own section, with delivery fees listed the

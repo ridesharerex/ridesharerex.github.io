@@ -19,7 +19,13 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, fourth round (local only, not pushed)
+### 2026-12-27, published to GitHub
+- Replaced everything in the GitHub repo with this redesign and erased the old history, with
+  the owner's approval. This also removed the old insurance card images.
+- The domain still points to WordPress. Old-address redirects use ridesharerex.com, so they
+  reach these pages only after the domain moves.
+
+### 2026-12-27, fourth round
 - EV recharge photo is now the owner's photo of Mitsu charging, with the parked cars behind it
   softened. Removed the old photo's credit line.
 - Every extra now has a photo. Added cargo box (the owner's photo of Loretto, cropped
@@ -30,13 +36,13 @@ Newest first. Add an entry for every change.
   limits differ between versions, so add them only from the label on the seat.
   Made 2019/2020, no cup holder. Its photo is the owner's, cut out onto white.
 
-### 2026-12-27, third round (local only, not pushed)
+### 2026-12-27, third round
 - Ski rack is $10/day on both cars, matching Turo. Its photo is now a close-up of the
   owner's own rack, which matches the Thule #92725 product pictures.
 - One-way trips show an "Email for pricing before booking" button instead of a price.
 - Added the owner's photo of the Cosco child safety seat, cropped to that seat.
 
-### 2026-12-27, second round (local only, not pushed)
+### 2026-12-27, second round
 - Extras page now has photos and the owner's latest Turo changes: 10 extras per car, air
   mattresses $5/day, and a Cosco child safety seat for both cars.
 - Both cars use the Thule #92725 ski rack (the owner has two). Removed the old rack and the
@@ -50,7 +56,7 @@ Newest first. Add an entry for every change.
 - Moved the pickup and return details from the Guest guide to that page.
 - Owner confirmed Loretto is an XSE. Discounts and fuel stations stay as they are.
 
-### 2026-12-27 (local only, not pushed)
+### 2026-12-27
 - Started a redesign from the exported WordPress content.
 - Added this file and excluded it from the published site.
 - New layout and styles in `_layouts/default.html` and `assets/css/site.css`.

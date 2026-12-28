@@ -28,11 +28,10 @@ Newest first. Add an entry for every change.
   (eBay, Poshmark, Mercari, Depop, Amazon).
 - Pickup page has a Sunriver section. Sunriver is delivery only, with no pickup spot. It
   links to Turo for the exact total.
-- Added approximate delivery costs to the Pickup page. Turo includes delivery in the daily rate
-  and the amount varies by trip, so these are ranges from comparing guest quotes with and
-  without delivery on this date: Redmond airport $95 to $120 (five quotes, both cars),
-  Sunriver address $55 to $66 (three quotes, both cars). Replace them if the owner gives
-  flat fees.
+- Added the owner's delivery fees to the Pickup page, copied from their Turo host settings
+  (both cars): Redmond airport $120, Sunriver Airport $100, Bend Municipal Airport $80,
+  custom delivery $70. Turo folds delivery into the daily rate, and guest quotes on this date
+  came in at or below these fees. Update `pickup.html` if the fees change on Turo.
 
 ### 2026-12-27, published to GitHub
 - Replaced everything in the GitHub repo with this redesign and erased the old history, with

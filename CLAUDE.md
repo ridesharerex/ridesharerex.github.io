@@ -24,6 +24,7 @@ Newest first. Add an entry for every change.
 - Loretto guests message the owner in the Turo app to unlock the car. The faraday bag is on the
   driver's seat at pickup for both cars. Same on the Pickup page.
 - Fuel: removed the closed Exxon stations. Now lists a 76 near RDM, both Shells in Sunriver,
+  the Shell on Hwy 20 in east Bend,
   and Chevrons near Bend airport and Reed Market Rd.
 - Extras must be added before the trip starts (also on the Extras page).
 - Mentions Sunriver delivery, and has a new search description.

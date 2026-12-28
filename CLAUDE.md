@@ -19,6 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, Pickup page by town (local only, not pushed)
+- Redmond, Bend, Sisters and Sunriver each have their own section, with delivery fees listed the
+  same way. Address delivery is $70 in every town.
+
 ### 2026-12-27, Guest guide review (published)
 - Check-in: the Turo app walks guests through photo verification in the 24 hours before a trip.
 - Loretto guests message the owner in the Turo app to unlock the car. The faraday bag is on the

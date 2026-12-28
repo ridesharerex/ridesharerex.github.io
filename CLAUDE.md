@@ -19,6 +19,13 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, home page review (local only, not pushed)
+- Intro says "Rideshare Rex" instead of "a local host", and adds Sunriver as a pickup spot.
+  Same change in the site description that search engines show.
+- Both car blurbs link to the Extras page.
+- Replaced the guest reviews with five from the past year on the owner's Turo profile.
+- Host section now mentions the owner's reselling business, ResellerRex, with store links.
+
 ### 2026-12-27, published to GitHub
 - Replaced everything in the GitHub repo with this redesign and erased the old history, with
   the owner's approval. This also removed the old insurance card images.

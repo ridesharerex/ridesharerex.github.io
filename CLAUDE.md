@@ -20,7 +20,8 @@ registration images, and guest information out of it.
 Newest first. Add an entry for every change.
 
 ### 2026-12-27, home page review (local only, not pushed)
-- Intro says "Rideshare Rex" instead of "a local host", and adds delivery to Sunriver.
+- Intro says "Rideshare Rex" instead of "a local host", and lists pickup and drop-off in
+  Bend, Redmond, Sisters and Sunriver. Outside Bend these are deliveries.
   Same change in the site description that search engines show.
 - Both car blurbs link to the Extras page.
 - Replaced the guest reviews with five from the past year on the owner's Turo profile.

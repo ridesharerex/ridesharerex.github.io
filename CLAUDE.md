@@ -19,7 +19,7 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
-### 2026-12-27, Loretto page review (local only, not pushed)
+### 2026-12-27, Loretto page review (published)
 - Both cars' booking buttons open the owner's Turo profile, by the owner's choice, so guests
   pick the car there. This undoes the direct Mitsu link.
 - Seven reviews on each car page, quoted as written on Turo.

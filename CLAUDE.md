@@ -19,17 +19,23 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, third round (local only, not pushed)
+- Ski rack is $10/day on both cars, matching Turo. Its photo is now a close-up of the
+  owner's own rack, which matches the Thule #92725 product pictures.
+- One-way trips show an "Email for pricing before booking" button instead of a price.
+- Added the owner's photo of the Cosco child safety seat, cropped to that seat. Still to do:
+  its model name and size limits.
+- New pet fee photo from Unsplash: a dog in a travel crate in the back of a truck.
+
 ### 2026-12-27, second round (local only, not pushed)
 - Extras page now has photos and the owner's latest Turo changes: 10 extras per car, air
-  mattresses $5/day, one-way trips $999, and a Cosco child safety seat for both cars.
+  mattresses $5/day, and a Cosco child safety seat for both cars.
 - Both cars use the Thule #92725 ski rack (the owner has two). Removed the old rack and the
   old car seat.
-- To do: add a photo and the size limits of the Cosco child safety seat when the owner
-  sends the model.
-- Photo sources: rack is the owner's own. Pet, refuel and distance are from Pexels. Air
+- Photo sources: rack is the owner's own. Refuel and distance are from Pexels. Air
   mattress is public domain. EV charging is CC BY-SA 3.0, so keep its credit line.
-- Rebuilt the Extras page to match the Turo listings on this date. When extras or prices change on Turo, update `extras.html`, and the pet fee
-  in `mitsu.html` and `loretto.html`.
+- Rebuilt the Extras page to match the Turo listings on this date. When extras or prices change on Turo, update
+  `extras.html`, and the pet fee in `mitsu.html` and `loretto.html`.
 - Added a Pickup and drop-off page at `/turo/turo-pu-do/` with the airport and Bend maps,
   directions, lockbox video, key photos and drop-off steps, and linked it in the menu.
 - Moved the pickup and return details from the Guest guide to that page.

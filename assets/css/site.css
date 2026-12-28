@@ -50,5 +50,6 @@ html{scroll-padding-top:120px}.cars,.host,.step{grid-template-columns:1fr;gap:20
 .items{list-style:none;padding:0;margin:0 0 32px}.item{display:grid;grid-template-columns:220px 1fr auto;gap:32px;align-items:center;border-top:1px solid var(--line);padding:24px 0;margin:0}
 .item img{border-radius:6px;width:100%;aspect-ratio:3/2;object-fit:cover}.item h2{font-size:1.3rem;margin-bottom:.3em}.item p{margin:0;color:var(--soft);max-width:34em}.item.no-photo .what{grid-column:1/3}
 .item dl{margin:0;display:grid;grid-template-columns:104px 104px;gap:16px}.item dt{color:var(--soft);font-size:.9rem}.item dd{margin:0;font-weight:600;white-space:nowrap}.item .none{font-weight:400;color:var(--soft)}
+.item .btn{justify-self:start}
 .credit{font-size:.85rem;color:var(--soft)}
 @media(max-width:800px){.item{grid-template-columns:1fr;gap:16px}.item.no-photo .what{grid-column:auto}.item dl{justify-content:start}}

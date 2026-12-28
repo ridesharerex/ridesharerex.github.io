@@ -19,6 +19,10 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-27, Extras page review (local only, not pushed)
+- Ski rack photo is now the owner's wider shot, showing the whole rack on Mitsu's roof instead
+  of a close-up of one end.
+
 ### 2026-12-27, Loretto page review (published)
 - Both cars' booking buttons open the owner's Turo profile, by the owner's choice, so guests
   pick the car there. This undoes the direct Mitsu link.

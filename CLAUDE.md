@@ -19,6 +19,11 @@ registration images, and guest information out of it.
 ## Change log
 Newest first. Add an entry for every change.
 
+### 2026-12-28, extras prices (published)
+- Matched the Extras page to the owner's new Turo prices, read from both live listings. Prepaid
+  refuel is $60/trip for Mitsu and $80/trip for Loretto, Mitsu's unlimited distance is $50/day,
+  and Loretto's cargo box is $10/day. Every other extra, including the pet fees, already matched.
+
 ### 2026-12-27, Mitsu key and driving video (published)
 - Mitsu's page has the owner's 2023 YouTube video on getting the key and driving basics, first in
   the questions, with a list of what it covers (from the owner) and a note that the faraday bag
